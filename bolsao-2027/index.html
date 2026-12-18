@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bolsão Progressão 2027 | 09/01 às 9h — Duque de Caxias</title>
+  <meta name="description" content="Faça a prova do Bolsão Progressão no dia 09/01/2027 às 9h em Duque de Caxias e conquiste descontos nos cursos presenciais de pré-vestibular e pré-militar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0b2c6d;      /* Azul institucional */
+      --primary-dark: #071e4b;
+      --accent: #f59e0b;       /* Destaque de conversão */
+      --accent-hover: #d97706;
+      --green: #16a34a;
+      --text: #1e293b;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --border: #e2e8f0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Topo / Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: var(--white);
+      padding: 48px 0 64px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.18);
+      color: #fcd34d;
+      border: 1px solid rgba(252, 211, 77, 0.4);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.1rem);
+      line-height: 1.15;
+      font-weight: 800;
+      max-width: 780px;
+      margin: 0 auto 16px;
+    }
+
+    .hero p {
+      font-size: clamp(1.05rem, 2.5vw, 1.2rem);
+      color: #dbeafe;
+      max-width: 640px;
+      margin: 0 auto 30px;
+    }
+
+    .info-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .info-pill {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 16px 32px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      text-decoration: none;
+      transition: transform 0.15s ease, background 0.15s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #111827;
+      box-shadow: 0 10px 25px rgba(245, 158, 11, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background: var(--green);
+      color: var(--white);
+    }
+
+    .btn-whatsapp:hover {
+      background: #15803d;
+    }
+
+    .sub-cta {
+      display: block;
+      margin-top: 12px;
+      font-size: 0.85rem;
+      color: #bfdbfe;
+    }
+
+    /* Seções */
+    section {
+      padding: 56px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: clamp(1.5rem, 3.5vw, 2.1rem);
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 36px;
+    }
+
+    /* Cards Como Funciona */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .step-num {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: #eff6ff;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      margin-bottom: 16px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+      color: var(--primary-dark);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Cursos */
+    .courses-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .course-item {
+      border-left: 4px solid var(--accent);
+      padding-left: 16px;
+    }
+
+    .course-item h3 {
+      font-size: 1.2rem;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+    }
+
+    /* Formulário */
+    .form-section {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .form-card {
+      max-width: 520px;
+      margin: 0 auto;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 24px;
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      padding: 13px 14px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      font-size: 1rem;
+      font-family: inherit;
+      background: var(--white);
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: 2px solid var(--primary);
+      border-color: var(--primary);
+    }
+
+    .form-card .btn {
+      width: 100%;
+      text-align: center;
+      margin-top: 8px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    details {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+    }
+
+    summary {
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--primary-dark);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.3rem;
+      color: var(--primary);
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Local e Footer */
+    .location-card {
+      background: var(--primary-dark);
+      color: var(--white);
+      border-radius: 20px;
+      padding: 36px 24px;
+      text-align: center;
+    }
+
+    .location-card h2 {
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+    }
+
+    .location-card p {
+      color: #dbeafe;
+      margin-bottom: 24px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 480px) {
+      .hero {
+        padding: 36px 0 48px;
+      }
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <span class="badge">Bolsão Presencial • Progressão 2027</span>
+      <h1>O Bolsão é simples e não tem pegadinha.</h1>
+      <p>
+        Faça a prova no dia <strong>09/01/2027, às 9h</strong>, no Progressão Caxias.
+        Seu desempenho define o desconto nos cursos presenciais de <strong>pré-vestibular</strong> e <strong>pré-militar</strong>.
+      </p>
+
+      <div class="info-bar">
+        <div class="info-pill">📅 09 de janeiro de 2027</div>
+        <div class="info-pill">⏰ 9h da manhã</div>
+        <div class="info-pill">📍 Rua Bento Gonçalves, 23 — Duque de Caxias</div>
+      </div>
+
+      <a href="#inscricao" class="btn btn-primary">Quero garantir minha vaga no Bolsão</a>
+      <span class="sub-cta">Inscrição rápida • Vagas limitadas para a prova presencial</span>
+    </div>
+  </header>
+
+  <!-- COMO FUNCIONA -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Como funciona o Bolsão 2027</h2>
+      <p class="section-subtitle">
+        É a forma mais tranquila de conhecer a escola e começar 2027 com o pé direito.
+      </p>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="step-num">1</div>
+          <h3>Faça sua inscrição</h3>
+          <p>Preencha seus dados rápidos aqui embaixo e confirme sua participação direto no WhatsApp da unidade.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">2</div>
+          <h3>Faça a prova no dia 09/01</h3>
+          <p>Compareça às 9h na Rua Bento Gonçalves, 23, Duque de Caxias. Aproveite para conhecer a estrutura do Progressão.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">3</div>
+          <h3>Garanta seu desconto</h3>
+          <p>O seu desempenho na prova define o desconto que você pode conquistar nas turmas presenciais de 2027.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURSOS -->
+  <section style="padding-top: 0;">
+    <div class="container">
+      <div class="courses-box">
+        <div class="course-item">
+          <h3>Pré-Vestibular Presencial</h3>
+          <p>Preparação focada para quem quer conquistar a vaga na universidade em 2027 com acompanhamento de perto em Duque de Caxias.</p>
+        </div>
+        <div class="course-item">
+          <h3>Pré-Militar Presencial</h3>
+          <p>Base forte, ritmo de prova e direção certa para quem mira as principais carreiras militares no ano que vem.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULÁRIO DE INSCRIÇÃO -->
+  <section id="inscricao" class="form-section">
+    <div class="container">
+      <h2 class="section-title">Garanta sua inscrição</h2>
+      <p class="section-subtitle">
+        Preencha em menos de 30 segundos para confirmar sua vaga na prova do dia 09/01/2027 às 9h.
+      </p>
+
+      <form class="form-card" id="bolsaoForm">
+        <div class="field">
+          <label for="nome">Nome completo do aluno</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required />
+        </div>
+
+        <div class="field">
+          <label for="whatsapp">WhatsApp</label>
+          <input type="tel" id="whatsapp" name="whatsapp" placeholder="(21) 99999-9999" required />
+        </div>
+
+        <div class="field">
+          <label for="curso">Qual curso você tem interesse?</label>
+          <select id="curso" name="curso" required>
+            <option value="">Selecione uma opção</option>
+            <option value="Pré-Vestibular Presencial">Pré-Vestibular Presencial</option>
+            <option value="Pré-Militar Presencial">Pré-Militar Presencial</option>
+            <option value="Ainda estou em dúvida">Ainda estou em dúvida</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Confirmar inscrição no WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Ficou alguma dúvida?</h2>
+      <p class="section-subtitle">As respostas rápidas sobre a prova do dia 09/01.</p>
+
+      <div class="faq-list">
+        <details>
+          <summary>Quando e onde será a prova?</summary>
+          <p>No dia <strong>09/01/2027 (sábado), às 9h</strong>, na unidade Progressão em <strong>Rua Bento Gonçalves, 23, Duque de Caxias</strong>.</p>
+        </details>
+        <details>
+          <summary>O Bolsão tem alguma pegadinha?</summary>
+          <p>Não. Você faz a inscrição, realiza a prova no dia 09/01 e o seu desempenho define o desconto disponível para os cursos presenciais de pré-vestibular e pré-militar em 2027.</p>
+        </details>
+        <details>
+          <summary>Para quais cursos vale o desconto?</summary>
+          <p>O desconto é válido para os cursos presenciais de <strong>pré-vestibular</strong> e <strong>pré-militar</strong> do Progressão Caxias.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO / CTA FINAL -->
+  <section style="padding-top: 0;">
+    <div class="container">
+      <div class="location-card">
+        <h2>Nos vemos no dia 09/01, às 9h!</h2>
+        <p>Progressão — Rua Bento Gonçalves, 23, Duque de Caxias</p>
+        <a
+          href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Bols%C3%A3o%20do%20dia%2009%2F01%2F2027."
+          target="_blank"
+          rel="noopener"
+          class="btn btn-whatsapp"
+        >
+          Tirar dúvida no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      Progressão Educação • Rua Bento Gonçalves, 23, Duque de Caxias — RJ
+    </div>
+  </footer>
+
+  <script>
+    // Envia os dados preenchidos direto para o WhatsApp da unidade
+    document.getElementById('bolsaoForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const curso = document.getElementById('curso').value;
+
+      const numeroDestino = '5521999999999'; // <-- Troque pelo WhatsApp oficial da unidade
+      const mensagem = `Olá! Quero me inscrever no Bolsão Progressão 2027 (09/01 às 9h).\n\n` +
+                       `*Nome:* ${nome}\n` +
+                       `*WhatsApp:* ${whatsapp}\n` +
+                       `*Interesse:* ${curso}`;
+
+      const url = `https://wa.me/${numeroDestino}?text=${encodeURIComponent(mensagem)}`;
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>
