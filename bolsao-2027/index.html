@@ -467,6 +467,22 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
   .hero-copy { min-height: auto; padding: 50px 22px 60px; }
   .hero { background-size: cover; }
 }
+
+#inicio.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, .82fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 88px);
+  padding: clamp(48px, 6vw, 90px) max(6vw, calc((100% - 1240px) / 2));
+  background: linear-gradient(100deg, rgba(8,32,51,.94), rgba(8,32,51,.74)), url("./assets/back.png") center / cover no-repeat, #082033;
+}
+#inicio.hero::after { content: none; }
+#inicio .hero-copy { min-height: 0; max-width: none; padding: 0; }
+#inicio .hero-photo { display: block; width: 100%; max-width: 460px; height: auto; justify-self: center; }
+@media (max-width: 740px) {
+  #inicio.hero { grid-template-columns: minmax(0,1fr); padding: 42px 22px 36px; gap: 28px; }
+  #inicio .hero-photo { max-width: 340px; }
+}
 </style>
 </head>
 <body>
@@ -487,6 +503,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
       <a class="btn" href="#contato">QUERO GARANTIR MINHA VAGA NO BOLSÃO <span>→</span></a>
       <p class="micro"><strong>Unidade Duque de Caxias.</strong> Rua Bento Gonçalves, 23.</p>
     </div>
+    <img class="hero-photo" width="800" height="800" alt="Fachada da unidade Progressão em Duque de Caxias" src="./assets/prog.png">
   </section>
   <section class="numbers" aria-label="Informações da prova">
     <div><strong>09/01/2027</strong><span>sábado, data da prova</span></div>
